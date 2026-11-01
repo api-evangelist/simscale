@@ -1,4 +1,4 @@
-# SimScale (simscale)
+# SimScale
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -66,64 +66,171 @@
 
 SimScale is a cloud-based computer-aided engineering (CAE) platform offering computational fluid dynamics (CFD), finite element analysis (FEA), and thermal simulation capabilities. The SimScale REST API enables programmatic project management, geometry upload, mesh generation, simulation setup and execution, and results extraction for engineering automation workflows.
 
-**APIs.json:** [https://raw.githubusercontent.com/api-evangelist/simscale/refs/heads/main/apis.yml](https://raw.githubusercontent.com/api-evangelist/simscale/refs/heads/main/apis.yml)
+**Areas:** CAE · CFD · FEA · Simulation · Engineering
 
-## Tags
+## SimScale on APIs.io
 
-- CAE
-- CFD
-- FEA
-- Simulation
-- Engineering
+Everything profiled for SimScale is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/simscale/](https://apis.io/providers/simscale/)** — or go straight to one of the APIs or properties below.
 
-## Timestamps
+### APIs (7)
 
-- **Created:** 2026-05-02
-- **Modified:** 2026-05-02
+- [SimScale Geometry API](https://apis.io/apis/simscale/simscale-geometry-api/) — CAD geometry upload and import
+- [SimScale Mesh Operations API](https://apis.io/apis/simscale/simscale-mesh-operations-api/) — Mesh generation and configuration
+- [SimScale Projects API](https://apis.io/apis/simscale/simscale-projects-api/) — Simulation project management
+- [SimScale Reports API](https://apis.io/apis/simscale/simscale-reports-api/) — Post-processing and results reporting
+- [SimScale Simulation Runs API](https://apis.io/apis/simscale/simscale-simulation-runs-api/) — Simulation execution and status
+- [SimScale Simulations API](https://apis.io/apis/simscale/simscale-simulations-api/) — Simulation setup and configuration
+- [SimScale Storage API](https://apis.io/apis/simscale/simscale-storage-api/) — File storage management
 
-## APIs
+### Published properties
 
-### SimScale REST API
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-The SimScale REST API provides programmatic access to the SimScale cloud simulation platform. Developers can manage projects, upload CAD geometry, configure meshing operations, set up and run CFD/FEA simulations, and retrieve results. Available on Enterprise plans. SDKs available for Python and C#.
+#### Agentic access (1)
 
-- **Human URL:** [https://www.simscale.com/docs/platform/api-and-sdk-documentation/](https://www.simscale.com/docs/platform/api-and-sdk-documentation/)
-- **Base URL:** `https://api.simscale.com`
+Which operations an agent can call, which act, and which need a human in the loop.
 
-#### Tags
+- [Simscale Agentic Access](https://apis.io/agentic-access/simscale/simscale-agentic-access/)
 
-- CFD
-- FEA
-- Simulation
-- Geometry
-- Meshing
-- Projects
+#### JSON Schema (2)
 
-#### Properties
+The data models the API reads and writes.
 
-- [Documentation](https://www.simscale.com/docs/platform/api-and-sdk-documentation/)
-- [Swagger U I](https://api.simscale.com/apidoc/swagger/index.html)
-- [OpenAPI](https://raw.githubusercontent.com/api-evangelist/simscale/refs/heads/main/openapi/simscale-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Python S D K](https://github.com/SimScaleGmbH/simscale-python-sdk)
-- [GitHub Organization](https://github.com/SimScaleGmbH)
-- [Authentication](https://www.simscale.com/docs/platform/api-and-sdk-documentation/)
-- [Spectral Rules](https://raw.githubusercontent.com/api-evangelist/simscale/refs/heads/main/rules/simscale-rules.yml)
-- [Postman Collection](collections/simscale.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/simscale.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+- [SimScale Project](https://apis.io/schemas/simscale/simscale-project/)
+- [SimScale Simulation](https://apis.io/schemas/simscale/simscale-simulation/)
 
-## Common Properties
+#### JSON Structure (1)
 
-- [LinkedIn](https://www.linkedin.com/company/simscale)
-- [GitHub Organization](https://github.com/SimScaleGmbH)
-- [Developer Portal](https://www.simscale.com/product/api/)
+Data models expressed in JSON Structure.
+
+- [Simscale Project Structure](https://apis.io/json-structure/simscale/simscale-project-structure/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Simscale Context](https://apis.io/jsonld/simscale/simscale-context/)
+
+#### Vocabulary (1)
+
+The provider's domain terms, defined.
+
+- [SimScale Vocabulary](https://apis.io/vocabularies/simscale/simscale-vocabulary/)
+
+#### Examples (2)
+
+Example requests and responses.
+
+- [Simscale Create Project Example](https://apis.io/examples/simscale/simscale-create-project-example/)
+- [Simscale Create Simulation Run Example](https://apis.io/examples/simscale/simscale-create-simulation-run-example/)
+
+#### Collections (8)
+
+Postman and Open Collection request collections.
+
+- [SimScale REST API](https://apis.io/collections/simscale/open-simscale/)
+- [SimScale REST Geometry API](https://apis.io/collections/simscale/open-simscale-geometry-api/)
+- [SimScale REST Geometry Mesh Operations API](https://apis.io/collections/simscale/open-simscale-mesh-operations-api/)
+- [SimScale REST Geometry Projects API](https://apis.io/collections/simscale/open-simscale-projects-api/)
+- [SimScale REST Geometry Reports API](https://apis.io/collections/simscale/open-simscale-reports-api/)
+- [SimScale REST Geometry Simulation Runs API](https://apis.io/collections/simscale/open-simscale-simulation-runs-api/)
+- [SimScale REST Geometry Simulations API](https://apis.io/collections/simscale/open-simscale-simulations-api/)
+- [SimScale REST Geometry Storage API](https://apis.io/collections/simscale/open-simscale-storage-api/)
+
+#### Governance rules (2)
+
+Spectral rulesets for the provider's contracts.
+
+- [SimScale — jsonschema rules](https://apis.io/rules/simscale/simscale-jsonschema-spectral-rules/)
+- [SimScale API Rules](https://apis.io/rules/simscale/simscale-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Simscale Authentication](https://apis.io/security/simscale/simscale-authentication/)
+- [Simscale Domain Security](https://apis.io/security/simscale/simscale-domain-security/)
+- [Simscale Vulnerability Disclosure](https://apis.io/security/simscale/simscale-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Simscale Plans Pricing](https://apis.io/plans/simscale/simscale-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Simscale Rate Limits](https://apis.io/rate-limits/simscale/simscale-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Simscale Finops](https://apis.io/finops/simscale/simscale-finops/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.simscale.com/)
 - [Documentation](https://www.simscale.com/docs/)
-- [Python S D K](https://github.com/SimScaleGmbH/simscale-python-sdk)
 - [Pricing](https://www.simscale.com/pricing/)
-- [Terms of Service](https://www.simscale.com/terms-of-service/)
-- [Privacy Policy](https://www.simscale.com/privacy-policy/)
+- [Blog](https://www.simscale.com/blog/feed/)
+- [Terms of service](https://www.simscale.com/terms-of-service/)
+- [Privacy policy](https://www.simscale.com/privacy-policy/)
+- [GitHub](https://github.com/SimScaleGmbH)
 
-## Maintainers
+## API Evangelist rating
 
-**FN:** API Evangelist
-**Email:** info@apievangelist.com
-**URL:** https://apievangelist.com
+**Kin Score 34.7** — thin · rubric 0.24.0 · scored 2026-10-17
+
+| Facet | Score |
+|---|---|
+| Discoverability | 66.1 |
+| Contract quality | 57.3 |
+| Contract governance | 13.6 |
+| Operational transparency | 10.5 |
+| Developer ergonomics | 33.3 |
+| Access clarity | 18.4 |
+
+**Agent readiness 17.9** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | derived (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+
+**Regulatory alignment 22.5** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/simscale/](https://apis.io/providers/simscale/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for SimScale: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/simscale/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
