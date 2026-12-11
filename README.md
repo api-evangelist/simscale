@@ -72,7 +72,7 @@ SimScale is a cloud-based computer-aided engineering (CAE) platform offering com
 
 Everything profiled for SimScale is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/simscale/](https://apis.io/providers/simscale/)** — or go straight to one of the APIs or properties below.
 
-### APIs (7)
+### APIs (26)
 
 - [SimScale Geometry API](https://apis.io/apis/simscale/simscale-geometry-api/) — CAD geometry upload and import
 - [SimScale Mesh Operations API](https://apis.io/apis/simscale/simscale-mesh-operations-api/) — Mesh generation and configuration
@@ -81,6 +81,25 @@ Everything profiled for SimScale is published on APIs.io rather than in this rep
 - [SimScale Simulation Runs API](https://apis.io/apis/simscale/simscale-simulation-runs-api/) — Simulation execution and status
 - [SimScale Simulations API](https://apis.io/apis/simscale/simscale-simulations-api/) — Simulation setup and configuration
 - [SimScale Storage API](https://apis.io/apis/simscale/simscale-storage-api/) — File storage management
+- [SimScale AI Models API](https://apis.io/apis/simscale/simscale-ai-models-api/) — Access to AI models and make predictions based on the models.
+- [SimScale CAD Features API](https://apis.io/apis/simscale/simscale-cad-features-api/) — Modify a CAD by adding features
+- [SimScale CAD Imports API](https://apis.io/apis/simscale/simscale-cad-imports-api/) — Create a CAD by importing a file
+- [SimScale CADs API](https://apis.io/apis/simscale/simscale-cads-api/) — Access and modify CAD information
+- [SimScale Component Registry API](https://apis.io/apis/simscale/simscale-component-registry-api/) — Read workflow component metadata, groups, versions, schemas, interfaces, and definitions.
+- [SimScale Data Repository API](https://apis.io/apis/simscale/simscale-data-repository-api/) — Upload, download, read, and list workflow data objects.
+- [SimScale Export API](https://apis.io/apis/simscale/simscale-export-api/) — Export simulation results to supported format and download them.
+- [SimScale Folders API](https://apis.io/apis/simscale/simscale-folders-api/) — Folders constitute the primary content organization element. They are identified by a `folderId`, which is unique across the platform. Folders cannot be…
+- [SimScale Materials API](https://apis.io/apis/simscale/simscale-materials-api/) — Access to material groups and materials
+- [SimScale Meshes API](https://apis.io/apis/simscale/simscale-meshes-api/) — Information about meshes
+- [SimScale Postprocessing API](https://apis.io/apis/simscale/simscale-postprocessing-api/) — Access to post-processing functionality
+- [SimScale Project Permissions API](https://apis.io/apis/simscale/simscale-project-permissions-api/) — Permissions are used to control access to Projects.
+- [SimScale Space Permissions API](https://apis.io/apis/simscale/simscale-space-permissions-api/) — Permissions are used to control access to Spaces. Each Space has a set of permissions that define who can access the Space and what actions they can perform.
+- [SimScale Spaces API](https://apis.io/apis/simscale/simscale-spaces-api/) — Spaces are the largest unit or content organization within SimScale. Each user has a Personal Space and can have access to one or more Team Spaces if they…
+- [SimScale Table Imports API](https://apis.io/apis/simscale/simscale-table-imports-api/) — Import tables
+- [SimScale Users API](https://apis.io/apis/simscale/simscale-users-api/) — Access to SimScale users
+- [SimScale Wind API](https://apis.io/apis/simscale/simscale-wind-api/) — Access to wind data
+- [SimScale Workflow Repository API](https://apis.io/apis/simscale/simscale-workflow-repository-api/) — Create, read, update, and list workflows and workflow versions.
+- [SimScale Workflow Runner API](https://apis.io/apis/simscale/simscale-workflow-runner-api/) — Create and track workflow runs, operation runs, and method runs.
 
 ### Published properties
 
@@ -90,20 +109,39 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Simscale Agentic Access](https://apis.io/agentic-access/simscale/simscale-agentic-access/)
+- [SimScale Agentic Access](https://apis.io/agentic-access/simscale/simscale-agentic-access/)
 
-#### JSON Schema (2)
+#### JSON Schema (21)
 
 The data models the API reads and writes.
 
+- [Cad.CadFeatureRequest](https://apis.io/schemas/simscale/simscale-cad-cad-feature-request/)
+- [ComponentRegistry.ComponentVersionDependencies](https://apis.io/schemas/simscale/simscale-component-registry-component-version-dependencies/)
+- [ComponentRegistry.ComponentVersionDependents](https://apis.io/schemas/simscale/simscale-component-registry-component-version-dependents/)
+- [Geometry](https://apis.io/schemas/simscale/simscale-geometry/)
+- [GeometryImportRequest](https://apis.io/schemas/simscale/simscale-geometry-import-request/)
+- [GeometryList](https://apis.io/schemas/simscale/simscale-geometry-list/)
+- [MeshOperation](https://apis.io/schemas/simscale/simscale-mesh-operation/)
+- [MeshOperationInput](https://apis.io/schemas/simscale/simscale-mesh-operation-input/)
+- [MeshOperationList](https://apis.io/schemas/simscale/simscale-mesh-operation-list/)
 - [SimScale Project](https://apis.io/schemas/simscale/simscale-project/)
+- [ProjectInput](https://apis.io/schemas/simscale/simscale-project-input/)
+- [ProjectList](https://apis.io/schemas/simscale/simscale-project-list/)
 - [SimScale Simulation](https://apis.io/schemas/simscale/simscale-simulation/)
+- [SimulationInput](https://apis.io/schemas/simscale/simscale-simulation-input/)
+- [SimulationList](https://apis.io/schemas/simscale/simscale-simulation-list/)
+- [SimulationResults](https://apis.io/schemas/simscale/simscale-simulation-results/)
+- [SimulationRun](https://apis.io/schemas/simscale/simscale-simulation-run/)
+- [SimulationRunList](https://apis.io/schemas/simscale/simscale-simulation-run-list/)
+- [StorageLocation](https://apis.io/schemas/simscale/simscale-storage-location/)
+- [WorkflowRunner.OperationRun](https://apis.io/schemas/simscale/simscale-workflow-runner-operation-run/)
+- [Workflows.SchemaDefinition](https://apis.io/schemas/simscale/simscale-workflows-schema-definition/)
 
 #### JSON Structure (1)
 
 Data models expressed in JSON Structure.
 
-- [Simscale Project Structure](https://apis.io/json-structure/simscale/simscale-project-structure/)
+- [SimScale Project Structure](https://apis.io/json-structure/simscale/simscale-project-structure/)
 
 #### JSON-LD (1)
 
@@ -121,8 +159,8 @@ The provider's domain terms, defined.
 
 Example requests and responses.
 
-- [Simscale Create Project Example](https://apis.io/examples/simscale/simscale-create-project-example/)
-- [Simscale Create Simulation Run Example](https://apis.io/examples/simscale/simscale-create-simulation-run-example/)
+- [SimScale Create Project Example](https://apis.io/examples/simscale/simscale-create-project-example/)
+- [SimScale Create Simulation Run Example](https://apis.io/examples/simscale/simscale-create-simulation-run-example/)
 
 #### Collections (8)
 
@@ -148,27 +186,27 @@ Spectral rulesets for the provider's contracts.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Simscale Authentication](https://apis.io/security/simscale/simscale-authentication/)
-- [Simscale Domain Security](https://apis.io/security/simscale/simscale-domain-security/)
-- [Simscale Vulnerability Disclosure](https://apis.io/security/simscale/simscale-vulnerability-disclosure/)
+- [SimScale Authentication](https://apis.io/security/simscale/simscale-authentication/)
+- [SimScale Domain Security](https://apis.io/security/simscale/simscale-domain-security/)
+- [SimScale Vulnerability Disclosure](https://apis.io/security/simscale/simscale-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Simscale Plans Pricing](https://apis.io/plans/simscale/simscale-plans-pricing/)
+- [SimScale Plans Pricing](https://apis.io/plans/simscale/simscale-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Simscale Rate Limits](https://apis.io/rate-limits/simscale/simscale-rate-limits/)
+- [SimScale Rate Limits](https://apis.io/rate-limits/simscale/simscale-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Simscale Finops](https://apis.io/finops/simscale/simscale-finops/)
+- [SimScale Finops](https://apis.io/finops/simscale/simscale-finops/)
 
 ## Where to find this API
 
@@ -176,26 +214,27 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.simscale.com/)
 - [Documentation](https://www.simscale.com/docs/)
+- [Getting started](https://www.simscale.com/docs/simulation-setup)
 - [Pricing](https://www.simscale.com/pricing/)
 - [Blog](https://www.simscale.com/blog/feed/)
-- [Terms of service](https://www.simscale.com/terms-of-service/)
-- [Privacy policy](https://www.simscale.com/privacy-policy/)
+- [Security](https://www.simscale.com/technology/security/)
+- [Terms of service](https://www.simscale.com/terms-and-conditions/)
 - [GitHub](https://github.com/SimScaleGmbH)
 
 ## API Evangelist rating
 
-**Kin Score 34.7** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 36.9** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
-| Contract quality | 57.3 |
+| Contract quality | 62.4 |
 | Contract governance | 13.6 |
-| Operational transparency | 10.5 |
-| Developer ergonomics | 33.3 |
-| Access clarity | 18.4 |
+| Operational transparency | 21.4 |
+| Developer ergonomics | 34.5 |
+| Access clarity | 14.9 |
 
-**Agent readiness 17.9** — agent-aware
+**Agent readiness 19.2** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -218,6 +257,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 22.5** — Horizontal (data, software, accessibility, platform)
 
