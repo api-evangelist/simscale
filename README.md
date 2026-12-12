@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-SimScale is a cloud-based computer-aided engineering (CAE) platform offering computational fluid dynamics (CFD), finite element analysis (FEA), and thermal simulation capabilities. The SimScale REST API enables programmatic project management, geometry upload, mesh generation, simulation setup and execution, and results extraction for engineering automation workflows.
+SimScale provides an AI‑native, cloud‑based computer‑aided engineering (CAE) platform delivering computational fluid dynamics (CFD), finite element analysis (FEA), thermal and electromagnetics simulations directly in the browser. Its REST API enables developers to automate project creation, geometry upload, mesh generation, simulation configuration, execution, and results retrieval, supporting integration of advanced engineering analysis into custom workflows and applications.
 
 **Areas:** CAE · CFD · FEA · Simulation · Engineering
 
@@ -111,31 +111,36 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [SimScale Agentic Access](https://apis.io/agentic-access/simscale/simscale-agentic-access/)
 
-#### JSON Schema (21)
+#### JSON Schema (73)
 
 The data models the API reads and writes.
 
+- [AiUserModel](https://apis.io/schemas/simscale/simscale-ai-user-model/)
+- [Cad](https://apis.io/schemas/simscale/simscale-cad/)
 - [Cad.CadFeatureRequest](https://apis.io/schemas/simscale/simscale-cad-cad-feature-request/)
+- [Cad.CadQueryRequest](https://apis.io/schemas/simscale/simscale-cad-cad-query-request/)
+- [CadImportRequest](https://apis.io/schemas/simscale/simscale-cad-import-request/)
+- [CadImportResponse](https://apis.io/schemas/simscale/simscale-cad-import-response/)
+- [CadState](https://apis.io/schemas/simscale/simscale-cad-state/)
+- [Collection Links](https://apis.io/schemas/simscale/simscale-collection-links/)
+- [Collection Meta Data](https://apis.io/schemas/simscale/simscale-collection-meta/)
 - [ComponentRegistry.ComponentVersionDependencies](https://apis.io/schemas/simscale/simscale-component-registry-component-version-dependencies/)
 - [ComponentRegistry.ComponentVersionDependents](https://apis.io/schemas/simscale/simscale-component-registry-component-version-dependents/)
-- [Geometry](https://apis.io/schemas/simscale/simscale-geometry/)
-- [GeometryImportRequest](https://apis.io/schemas/simscale/simscale-geometry-import-request/)
-- [GeometryList](https://apis.io/schemas/simscale/simscale-geometry-list/)
-- [MeshOperation](https://apis.io/schemas/simscale/simscale-mesh-operation/)
-- [MeshOperationInput](https://apis.io/schemas/simscale/simscale-mesh-operation-input/)
-- [MeshOperationList](https://apis.io/schemas/simscale/simscale-mesh-operation-list/)
-- [SimScale Project](https://apis.io/schemas/simscale/simscale-project/)
-- [ProjectInput](https://apis.io/schemas/simscale/simscale-project-input/)
-- [ProjectList](https://apis.io/schemas/simscale/simscale-project-list/)
-- [SimScale Simulation](https://apis.io/schemas/simscale/simscale-simulation/)
-- [SimulationInput](https://apis.io/schemas/simscale/simscale-simulation-input/)
-- [SimulationList](https://apis.io/schemas/simscale/simscale-simulation-list/)
-- [SimulationResults](https://apis.io/schemas/simscale/simscale-simulation-results/)
-- [SimulationRun](https://apis.io/schemas/simscale/simscale-simulation-run/)
-- [SimulationRunList](https://apis.io/schemas/simscale/simscale-simulation-run-list/)
-- [StorageLocation](https://apis.io/schemas/simscale/simscale-storage-location/)
-- [WorkflowRunner.OperationRun](https://apis.io/schemas/simscale/simscale-workflow-runner-operation-run/)
-- [Workflows.SchemaDefinition](https://apis.io/schemas/simscale/simscale-workflows-schema-definition/)
+- [CreateAiPredictionRequest](https://apis.io/schemas/simscale/simscale-create-ai-prediction-request/)
+- [CreateAiPredictionResponse](https://apis.io/schemas/simscale/simscale-create-ai-prediction-response/)
+- [CreateAsyncAiPredictionResponse](https://apis.io/schemas/simscale/simscale-create-async-ai-prediction-response/)
+- [CreateExportRequest](https://apis.io/schemas/simscale/simscale-create-export-request/)
+- [CreateExportResponse](https://apis.io/schemas/simscale/simscale-create-export-response/)
+- [CreateSavedSelectionRequest](https://apis.io/schemas/simscale/simscale-create-saved-selection-request/)
+- [CreateSavedSelectionResponse](https://apis.io/schemas/simscale/simscale-create-saved-selection-response/)
+- [DataId](https://apis.io/schemas/simscale/simscale-data-id/)
+- [DataRepository.CreateUploadSessionRequest](https://apis.io/schemas/simscale/simscale-data-repository-create-upload-session-request/)
+- [DataRepository.DataInfo](https://apis.io/schemas/simscale/simscale-data-repository-data-info/)
+- [DataRepository.DomainSpecificMetadata](https://apis.io/schemas/simscale/simscale-data-repository-domain-specific-metadata/)
+- [DataRepository.StartUploadSessionAppendRequest](https://apis.io/schemas/simscale/simscale-data-repository-start-upload-session-append-request/)
+- [DataRepository.UploadSessionAppend](https://apis.io/schemas/simscale/simscale-data-repository-upload-session-append/)
+- [DownloadOriginalCadResponse](https://apis.io/schemas/simscale/simscale-download-original-cad-response/)
+- …and 48 more published on APIs.io
 
 #### JSON Structure (1)
 
